@@ -1,0 +1,11 @@
+{
+  "name": "Driki Maps Radar",
+  "short_name": "Driki Radar",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071a3d",
+  "theme_color": "#071a3d",
+  "description": "الملاحة والبحث وتنبيهات الطريق"
+}
