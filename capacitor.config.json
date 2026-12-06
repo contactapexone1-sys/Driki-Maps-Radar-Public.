@@ -1,0 +1,8 @@
+{
+  "appId": "ma.driki.mapsradar",
+  "appName": "Driki Maps Radar",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

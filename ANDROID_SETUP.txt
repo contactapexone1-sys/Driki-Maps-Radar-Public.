@@ -1,0 +1,6 @@
+إعداد Android:
+بعد تنفيذ npx cap add android، تأكد من وجود الأذونات التالية داخل android/app/src/main/AndroidManifest.xml:
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.INTERNET" />
+أضف طلب إذن وقت التشغيل من واجهة التطبيق/إضافة Capacitor Geolocation قبل استعمال GPS.
